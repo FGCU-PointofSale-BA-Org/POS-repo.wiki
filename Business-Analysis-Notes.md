@@ -1,12 +1,15 @@
 # Business Requirements Specification (BRS)
 < Description of BRS >
+> Business Requirements Specification (BRS) is a set of engineering activities performed to analyze a business, corporation, enterprise, and/or stakeholders' needs in order to solve a problem.  
 
 ***
 
 # Reading Notes
 
 ## SWEBOKwiki Business or Mission Analysis
-Business Requirements Specification (BRS) is a set of engineering activities performed to analyze a business, corporation, enterprise, and/or stakeholders' needs in order to solve a problem. This is created prior to and revised throughout the development of a system-of-interest (SoI). Revisions are necessary to ensure that the purpose of the BRS is always focused on providing a solution adhering to the intended mission. 
+> The starting point for any engineering solution by understanding contextual information (socio-economic and technological) for potential problems and opportunities is Mission/Business Analysis (M.A./B.A.). Business Analysis is developed prior to and revised throughout the creation and implementation of a system-of-interest (SoI). Revisions are necessary to ensure that the purpose of the BRS is always focused on providing a solution adhering to the intended mission.
+> Essentially, this is the "identification, characterization, and assessment of an operational problem or opportunity" that a business or enterprise intends to resolve or capitalize on for the purpose of earning revenue. Specifically, B.A. defines what problem needs to be solved, but not how to solve it. Defining the problem is needed to allow software engineers to know the operating space in which they must work to have a clear picture of what the business and/or stakeholders are aiming for. Some analytical tools that may be required are mathematical analysis, modeling, simulation, visualization, and any other type of analytical tool that will serve to benefit the developers in achieving the mission and meeting needs or accomplishing objectives.
+> M.A. 
 
 ## 29148-2018 6.2 Business or mission analysis process
 
