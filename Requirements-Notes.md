@@ -1,4 +1,5 @@
 # General Requirement Statement Notes
+Requirements generation is the method of creating specific statements that dictate how a piece of software should function, look, operate, and perform. When generating a requirement, there are standards as to what makes a requirement sufficient for inclusion in the documentation of the product being developed. There is certain formatting that is required so that the produced requirements are clear, concise, specific, necessary, and unambiguous to avoid confusion when a product manager is leading developers to program a piece of software for a client/stakeholder. These requirements should be categorized, given a version number, and further abide by all formatting guidelines created by IEEE to ensure a high level of professionalism and effectiveness.
 
 ## Product and Process Requirements
 Product and process requirements are different in the way that one is for what the product should be (the descriptions and definitions of certain features of the software) and the other is detailing how the development of the software should be done (the software being produced using an AGILE method). The product requirements can lead to developing process requirements in certain ways.
@@ -68,10 +69,27 @@ Totality Terms - Any term that will cause the requirement to imply "all/nothing/
 "All posts will need to pass review by AI content moderators."
 
 ## Requirements attributes
+Descriptive attributes should be used to define identifying relevant requirements so that it will be helpful to understand/manage the requirements produced.
 
+Per Section 5.2.8.2, important example attributes are:
+Identification - The requirement will have a unique identifier to label the requirement throughout the SLDC of the product. This will never change or be reused even if the requirement changes or if the identified requirement is deleted.
+
+Version Number - The version number associated with the requirement is used to ensure that, as the product develops and the requirement adjusts to fit the need, it can be correctly referred to by the version that all developers are currently working towards.
+
+Owner - The owner is the person or element of the organization that has the proper authority to alter the requirement, report the status, and discuss things about the requirement.
+
+Stakeholder Priority - This is the priority that the stakeholder has placed on the requirement. This is done to ensure that the highest prioritized items are considered first.
+
+Risk - Each requirement shall have a risk value associated with it based on a number of factors. Requirements are at risk of failing if they do not adhere to the standards of requirement creation per IEEE.
+
+Rationale - The rationale refers to the "why" a requirement is needed. This justifies its need to be included in the set of requirements.
+
+Difficulty - The difficulty should be included for each requirement to annotate the context of breadth and affordability.
+
+Type - Type will represent the intent and properties of the requirement. A type attribute allows for categorizing requirements into groups.
 
 # Sample Requirement Statement
-Functional: BLOGR shall be a decentralized web-based NOSTR client that provides an intuitive suite of word-processing tools with integrated formatting methods that allow the user to write long-form "blog" style posts and showcase the posts in a clear and organized format for standard desktop and laptop monitors. 
+[BLOGR-Func-001] BLOGR shall be a decentralized web-based NOSTR client that provides an intuitive suite of word-processing tools with integrated formatting methods that allow the user to write long-form "blog" style posts and showcase the posts in a clear and organized format for standard desktop and laptop monitors. 
 
 ## Characteristics of this individual requirement
 
