@@ -68,6 +68,8 @@ Loopholes - Phrases that allow for the requirement to not be fulfilled due to cr
 Totality Terms - Any term that will cause the requirement to imply "all/nothing/every/none" wordage.
 "All posts will need to pass review by AI content moderators."
 
+Incomplete References - Requirements must be able to be referreced for future callback during development.
+
 ## Requirements attributes
 Descriptive attributes should be used to define identifying relevant requirements so that it will be helpful to understand/manage the requirements produced.
 
@@ -89,10 +91,32 @@ Difficulty - The difficulty should be included for each requirement to annotate 
 Type - Type will represent the intent and properties of the requirement. A type attribute allows for categorizing requirements into groups.
 
 # Sample Requirement Statement
-[BLOGR-Func-001] BLOGR shall be a decentralized web-based NOSTR client that provides an intuitive suite of word-processing tools with integrated formatting methods that allow the user to write long-form "blog" style posts and showcase the posts in a clear and organized format for standard desktop and laptop monitors. 
+BLOGR shall be a decentralized NOSTR client that allows the user to write long-form "blog" style posts formatted for standard laptop and desktop web browsers. [Risk: Medium]
 
 ## Characteristics of this individual requirement
+Necessary - This requirement is necessary as it is the bedrock for the formation of the product. It clearly states the product's intended purpose for what the product will do.
+
+Appropriate - There is enough detail to describe what the product will do, but does not overexplain how the product will work. 
+
+Unambiguous - The requirement is short and simple with descriptive wording to describe what the product will do.
+
+Complete - The requirement states everything that the product will do in order to be a blogging client.
+
+Singular - The one capability explained is that it will be a long-form blogging client.
+
+Feasible - The product can be scaled up or down based on the avaliable timeframe and resources. With it being FOSS, there can be other developers worldwide working on the software alongside the core developers.
+
+Verifiable - The requirement can be verified to have been completed when it is capable of writing long-form blog posts formatted to a standard web browser on a laptop or desktop computer. 
+
+Correct - There are no long-form Nostr clients currently on the market. All clients at the moment are focused on short Twitter-esque posts.
+
+Conforming - The requirement fits the standard of IEE to have a [Subject][Action][Constraint/Action].
 
 ## Requirements Language Criteria
+The requirement produced does noth have ambiguous, vague, subjective, or superlative terms in its statement. It is atomic describing the single purpose of the product to be used for writting blogs on a developed Nostr client. It does not use comparative phrasing such as "better than Tumblr" as that is an opinion and holds no value for such statement. 
 
 ## Requirements attributes
+Identification: [BLOGR-Func-001]
+Stakeholder Priority: [Priority: 2]
+Type: Product Requirement
+This requirement states a feature of the product and describes how it will be used to interact with the product.
