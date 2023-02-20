@@ -1,8 +1,10 @@
 # General Requirement Statement Notes
 
 ## Product and Process Requirements
+Product and process requirements are different in the way that one is for what the product should be (the descriptions and definitions of certain features of the software) and the other is detailing how the development of the software should be done (the software being produced using an AGILE method). The product requirements can lead to developing process requirements in certain ways.
 
 ## Functional and Nonfunctional Requirements
+With functional and non-functional requirements, the main difference is that the former describes how the product will work while the latter will constrain how it will work. For example, a functional requirement could say that a car must have a radar system that will apply the brakes to avoid a collision, whereas the nonfunctional requirement will dictate the accuracy of the sensors used in the system.
 
 ## Requirements Construct
 
