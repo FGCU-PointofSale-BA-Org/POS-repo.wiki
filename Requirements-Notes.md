@@ -15,6 +15,25 @@ There are many ways to develop requirements, but some of the more common methods
 Conditions and constraints are important parts of a requirement. Conditions are specific attributes that need to be measured in order to meet the requirement, while constraints limit the design or implementation of the system. In agile development, requirements may be expressed using user stories, without using the word "shall". It's important to define all terms related to requirements engineering and apply them consistently throughout the development process.
 
 ## Characteristics of Individual Requirements
+When developing individual requirements, they must meet certain characteristics in order to be considered valid. These characteristics are as follows:
+
+Necessary - For a requirement to be necessary, that means that the requirement is not superfluous. It should serve a purpose and provide guidance that could otherwise not be found in other requirements. It is currently relevant and not obsolete with the passage of time.
+
+Appropriate - The requirement must have the right amount of detail and have the specific intent for the level of the entity being referred. It should not be too broad or too specific.
+
+Unambiguous - The requirement should be clear and concise to not cause confusion. There should only be one interpretation of the requirement.
+
+Complete - The requirement should be able to describe everything that the feature, usage, quality factor, etc. should be in order to meet the need of the entity.
+
+Singular - There is one requirement explaining one capability, characteristic, or constraint.
+
+Feasible - This means that the requirement must be capable of being achieved within the allotted timeframe with the provided resources.
+
+Verifiable - The requirement must be written in such a way that the completion of the product feature is able to be proven to the customer's satisfaction. Measurability is able to enhance verifiability.
+
+Correct - Able to accurately represent the need of the entity that is purchasing the product.
+
+Conforming - The requirement must conform to the standard template set out by IEEE.
 
 ## Requirements Language Criteria
 Requirements should state the needs, not how they will be implemented. This means that it will need to have the definition of "what" the product will provide and not the design will be made. Once the requirement is created and deployed throughout the different levels of the system, it can then be decided how the design and implementation of the requirement will be put forth. As stated, this is an iterative and recursive process of the application of requirements. It should not be written with vague wording or general terms as this will cause different interpretations to rise when developing the code. The following are terms (with examples) to avoid when writing requirements:
@@ -50,7 +69,7 @@ Totality Terms - Any term that will cause the requirement to imply "all/nothing/
 
 
 # Sample Requirement Statement
-Functional: BLOGR shall be a decentralized web-based NOSTR client that provides an intuitive suite of word-processing tools with integrated formatting methods that allow the user to write long-form "blog" style posts and showcase the posts in a clear and organized format. 
+Functional: BLOGR shall be a decentralized web-based NOSTR client that provides an intuitive suite of word-processing tools with integrated formatting methods that allow the user to write long-form "blog" style posts and showcase the posts in a clear and organized format for standard desktop and laptop monitors. 
 
 ## Characteristics of this individual requirement
 
