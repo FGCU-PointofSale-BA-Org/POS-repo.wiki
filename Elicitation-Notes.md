@@ -58,3 +58,5 @@ Business Rules: The business will have rules in place that will dictate what wil
 Operational Environment: This source puts a constrain how the software product will need to be used. For example, a PoS could be designed for either a stationary, a mobile, or both methods which would dictate what the software would need to do in order to function as intended.
 
 Organizational Environment: When designing the software product, software engineers should take heed to how an organization operates so that unnecessarily impacts can be reduced. This would take into consideration such things as culture or internal politics of the organization.
+
+[User Characteristics of Point-of-Sale Product](https://github.com/FGCU-PointofSale-BA-Org/POS-repo.wiki.git)
