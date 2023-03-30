@@ -1,1 +1,1 @@
-Welcome to the FoldApp-repo wiki!
+Welcome to the POS-repo wiki!
